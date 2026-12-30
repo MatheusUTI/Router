@@ -21,3 +21,7 @@ Este é o mapa para navegar no repositório de conhecimento do **RotaOperational
 - [08_CHANGELOG.md](./08_CHANGELOG.md) — Histórico de versões e iterações AISDD.
 - [10_TEST_CHECKLIST.md](./10_TEST_CHECKLIST.md) — Roteiro de testes manuais e regressão operacional.
 - [11_TEST_STRATEGY.md](./11_TEST_STRATEGY.md) — Estratégia de testes automatizados unitários, integração e E2E.
+
+## Ferramentas de desenvolvimento assistido por IA (piloto)
+
+- [AI_TOOLING.md](AI_TOOLING.md) — procedimento opcional Graphify/RTK/Ponytail; `AGENTS.md` registra o uso; `.graphifyignore` e `.graphifyrc` configuram índice local e orçamento. Não altera arquitetura ou tarefas pendentes.

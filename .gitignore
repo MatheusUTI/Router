@@ -6,3 +6,8 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Local AI tooling artifacts (never commit source graph/cache)
+/graphify-out/
+/.graphify-cache/
+/.graphify_*
