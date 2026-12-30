@@ -30,3 +30,7 @@ Os ciclos fundamentais de integração SSW foram concluídos com sucesso:
 
 4. **Validações:**
    - Execute sempre `npm test` e `npm run lint`.
+
+## 30/12/2026 — piloto de eficiência de IA
+
+Instruções locais e configuração Graphify preparadas; RTK explícito e princípios Ponytail sem hooks. Consulte [AI_TOOLING.md](AI_TOOLING.md). Instalação, geração de grafo e benchmark ainda não executados. Nenhuma alteração de produto; próxima tarefa funcional e seus gates permanecem os mesmos.
